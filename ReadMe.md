@@ -61,7 +61,7 @@ Company Name   | Title (and link to Job Description) | Date Posted |
 <a name="ControlRisks"></a> Control Risks (Contract for Fortune 500) | [Physical Red Team Specialist](https://drive.google.com/file/d/1lvvRzp55LgSGqybsrS6ryE0GZaJM3Gg3/view?usp=sharing) | 2025 - November
 <a name="uhg"></a> UnitedHealth Group | [Senior Physical Red Team Security Analyst (Technical)](https://drive.google.com/file/d/1fQqcXm3PISQmjmV46TXJq56zCJwoCKwT/view?usp=drive_link) | 2026 - April
 <a name="DICE"></a> Newport News Public Schools (Via BizFusion) | [Social Engineering & Physical Security Testing Lead](https://drive.google.com/file/d/1SV3drFn41Es-lZgHmUZEBQR9RfWitOjA/view?usp=drive_link) | 2026 - May
-<a name="PinkSingapore"></a> Pinkerton (Contractor for Large Company) | [Physical Red Team Program Manager](https://docs.google.com/document/d/1USQtCe7xxV8uBdESvuKmBLWENkr38sf4/edit?usp=sharing&ouid=109628930701236366422&rtpof=true&sd=true) | 2026 - June
+<a name="PinkSingapore"></a> Pinkerton (Contractor for Large Company) | [Physical Red Team Program Manager](https://drive.google.com/file/d/1eWGsjv6rhC2eoFO3Qm_GuyHgvG8MdeE7/view?usp=sharing) | 2026 - June
 <br/>
 <br/>
 <br/>
