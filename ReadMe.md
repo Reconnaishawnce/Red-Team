@@ -63,6 +63,7 @@ Company Name   | Title (and link to Job Description) | Date Posted |
 <a name="DICE"></a> Newport News Public Schools (Via BizFusion) | [Social Engineering & Physical Security Testing Lead](https://drive.google.com/file/d/1SV3drFn41Es-lZgHmUZEBQR9RfWitOjA/view?usp=drive_link) | 2026 - May
 <a name="PinkSingapore"></a> Pinkerton (Contractor for Large Company) | [Physical Red Team Program Manager](https://drive.google.com/file/d/1eWGsjv6rhC2eoFO3Qm_GuyHgvG8MdeE7/view?usp=sharing) | 2026 - June
 <a name="PNC"></a> PNC Bank | [Security Specialist Sr - Fraud & Physical Red Team](https://docs.google.com/document/d/1PIqJiNxBBsrkUdEKutYki7GXF91-7mpJosyv3ZNtkYY/edit?tab=t.0) | 2026 - July
+<a name="SpaceX"></a> SpaceX | [Lead Security Officer](https://drive.google.com/file/d/1oUvQStaz2ZIFrRY53pQIHhDvQFNSJuTD/view?usp=sharing) <br /> Part-Time Red Teamer Positions in Palo Alto, CA and Memphis, TN | 2026 - August
 <br/>
 <br/>
 <br/>
