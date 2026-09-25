@@ -64,6 +64,9 @@ Company Name   | Title (and link to Job Description) | Date Posted |
 <a name="PinkSingapore"></a> Pinkerton (Contractor for Large Company) | [Physical Red Team Program Manager](https://drive.google.com/file/d/1eWGsjv6rhC2eoFO3Qm_GuyHgvG8MdeE7/view?usp=sharing) | 2026 - June
 <a name="PNC"></a> PNC Bank | [Security Specialist Sr - Fraud & Physical Red Team](https://docs.google.com/document/d/1PIqJiNxBBsrkUdEKutYki7GXF91-7mpJosyv3ZNtkYY/edit?tab=t.0) | 2026 - July
 <a name="SpaceX"></a> SpaceX | [Lead Security Officer](https://drive.google.com/file/d/1oUvQStaz2ZIFrRY53pQIHhDvQFNSJuTD/view?usp=sharing) <br /> Part-Time Red Teamer Positions in Palo Alto, CA and Memphis, TN | 2026 - August
+<a name="InterSec"></a> InterSec (Local Government Contractor) | [Physical Penetration Tester](https://drive.google.com/file/d/1sjdKoJN1FEaj4vfR67wSvefOu8SNUjJN/view?usp=drive_link) <br /> Contract/Freeland Physical Red Team position in Atlanta, GA area. Part of regional government contract. Job description written, poorly, by AI. | 2026 - September
+<a name="Pinkerton"></a> Pinkerton | [Red Team Program Manager](https://docs.google.com/document/d/1MtgpP1Z6kFZrx7Zu__dy2w7s__gTo1s1JfaldouvNqU/edit?usp=sharing) <br /> Full time PRT Program Manager position in Singapore. Likely embedded at a major tech. or multinational company. | 2026 - September
+<a name="Google"></a> Google | [Global Physical Security Red Team Lead](https://docs.google.com/document/d/1tsBmjPnd4xjshBC9VCUvh22Sct0f9Mnleg67XrqytQE/edit?usp=sharing) <br /> Red Team Lead position for Google's GSRS team with global coverage. | 2026 - September
 <br/>
 <br/>
 <br/>
