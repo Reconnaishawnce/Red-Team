@@ -52,6 +52,7 @@ Recon can tip off a target as easily as the live op can.
 | [IntelTechniques](https://inteltechniques.com/tools/Address.html) | OSINT tool collection (address, person, company) |
 | [OSINT Framework](https://osintframework.com/) | Categorized index of OSINT resources |
 | [Hunter.io](https://hunter.io) | Email pattern / address discovery |
+| [UserSearch](https://usersearch.com/) | Username, email and phone research with public and premium data sources in one platform; full access requires an account and premium data is paid |
 | [WiGLE.net](https://wigle.net) | Wardriving / SSID + BSSID + BLE mapping |
 | [Shodan](https://shodan.io) | Internet-exposed devices, cameras, controllers |
 | [SunCalc](https://www.suncalc.org) | Sun position / shadow & lighting timing |
